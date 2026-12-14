@@ -156,8 +156,20 @@ http://localhost/student_management_system/
 
 ## 📸 Screenshots
 
-Screenshots of the dashboard, student management, attendance, and analytics pages will be added here.
+### Dashboard
+![Dashboard](screenshots/dashboard.png)
 
+### Student Management
+![Student List](screenshots/students.png)
+
+### Attendance Management
+![Attendance](screenshots/attendance.png)
+
+### Analytics Dashboard
+![Analytics](screenshots/analytics.png)
+
+### Admin Management
+![Manage Admins](screenshots/manage-admins.png)
 ## 🎯 Project Objective
 
 This project was developed to gain practical experience in full-stack web development, database management, authentication, authorization, CRUD operations, and data visualization.
