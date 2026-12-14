@@ -1,0 +1,10 @@
+# Database credentials
+/config/database.php
+
+# Environment files
+.env
+
+# Temporary files
+*.log
+.DS_Store
+Thumbs.db
